@@ -1,3 +1,4 @@
+
 name: Build PASHUMITRA APK
 
 on:
@@ -26,7 +27,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract project
-        run: unzip -q PASHUMITRA_Source_Updated.zip -d buildsrc
+        run: unzip -q PASHUMITRA_Photo_Fix_Source.zip -d buildsrc
 
       - name: Build APK
         working-directory: buildsrc/PASHUMITRA_Android
